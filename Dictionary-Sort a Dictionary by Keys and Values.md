@@ -30,9 +30,17 @@ To write a Python program that sorts a dictionary's:
 ---
 
 ## 🧪Program
-Add Code here
+```
+dict={'a':17,'f':5,'c':9,'d':8}
+a=sorted(dict.items())
+b=sorted(dict.items(),key=lambda item: item[1])
+print(a)
+print(b)
+```
 
 ## Sample Output
 
-## Result
+<img width="635" height="200" alt="{F2BE04E7-7433-4C09-9487-29F08B690E6E}" src="https://github.com/user-attachments/assets/a823f94a-a5d5-4b10-8301-40fa9bf35c37" />
 
+## Result
+Code run successfully
